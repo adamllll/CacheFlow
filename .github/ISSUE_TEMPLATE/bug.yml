@@ -1,0 +1,37 @@
+name: 问题反馈
+description: 启动、缓存识别、预览或导出异常
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传 tdata、私人视频、密钥或含账号信息的截图。安全问题请参阅 SECURITY.md。
+  - type: input
+    id: version
+    attributes:
+      label: CacheFlow 版本
+      description: 在窗口右上角「关于」查看。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows 和 Telegram Desktop 版本
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 使用模式
+      options:
+        - 展示模式
+        - 个人库
+        - 程序启动前
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤和实际结果
+      description: 可先尝试用展示样片复现。粘贴报错前隐去用户目录和媒体文件名。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果

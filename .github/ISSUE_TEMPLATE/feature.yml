@@ -1,0 +1,17 @@
+name: 功能建议
+description: 描述使用场景和希望改善的地方
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题？
+      description: 请用文字或展示数据描述，避免分享个人媒体和账号信息。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 希望怎么操作？
+    validations:
+      required: true

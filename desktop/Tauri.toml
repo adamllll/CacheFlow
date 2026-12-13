@@ -1,0 +1,14 @@
+productName = "CacheFlow"
+identifier = "local.cacheflow.desktop"
+
+[build]
+frontendDist = "dist"
+
+[[app.windows]]
+label = "main"
+title = "CacheFlow · 视频缓存"
+width = 1280
+height = 800
+minWidth = 840
+minHeight = 600
+center = true

@@ -1,0 +1,4 @@
+identifier = "main"
+description = "Local CacheFlow window"
+windows = ["main"]
+permissions = ["pytauri:default", "core:window:allow-close", "core:window:allow-destroy", "core:event:default", "dialog:allow-open"]
